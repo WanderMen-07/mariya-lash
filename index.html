@@ -48,15 +48,7 @@ nav .links a:hover{color:var(--ink)}
 .hero h1{font-size:clamp(42px,6vw,64px);margin-bottom:8px}
 .hero .sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:var(--accent-deep);margin-bottom:24px}
 .hero p.lead{max-width:44ch;color:var(--muted);font-size:17px;margin-bottom:36px}
-.hero-visual{
-  aspect-ratio:4/5;border-radius:2px;overflow:hidden;
-  background:linear-gradient(160deg,#f3e7e2 0%,#ead7d1 55%,#e3cbc4 100%);
-  position:relative;
-}
-.hero-visual::after{
-  content:"фото работ";position:absolute;inset:auto 0 20px 0;text-align:center;
-  font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#a98d85;
-}
+.hero-visual{aspect-ratio:4/5;border-radius:2px;overflow:hidden;background:url('img/work1.jpg') center/cover;position:relative}
 .cta-row{display:flex;gap:16px;flex-wrap:wrap}
 .btn{
   display:inline-block;padding:14px 34px;min-height:44px;
@@ -184,12 +176,12 @@ footer{padding:36px 0;text-align:center;font-size:13px;color:var(--muted);border
     <div class="eyebrow">Работы</div>
     <h2>Свежие работы</h2>
     <div class="gallery">
-      <div class="ph ph1" data-label="классика" role="img" aria-label="Место под фото работы"></div>
-      <div class="ph ph2" data-label="2D" role="img" aria-label="Место под фото работы"></div>
-      <div class="ph ph3" data-label="3D" role="img" aria-label="Место под фото работы"></div>
-      <div class="ph ph4" data-label="лисий эффект" role="img" aria-label="Место под фото работы"></div>
-      <div class="ph ph5" data-label="ламинирование" role="img" aria-label="Место под фото работы"></div>
-      <div class="ph ph6" data-label="коррекция" role="img" aria-label="Место под фото работы"></div>
+      <div class="ph ph1" style="background:url('img/work3.jpg') center/cover" data-label="классика" role="img" aria-label="Наращивание, классика"></div>
+      <div class="ph ph2" style="background:url('img/work6.jpg') center/cover" data-label="объём" role="img" aria-label="Наращивание, объём"></div>
+      <div class="ph ph3" style="background:url('img/work7.jpg') center/cover" data-label="2D" role="img" aria-label="Наращивание 2D"></div>
+      <div class="ph ph4" style="background:url('img/work10.jpg') center/cover" data-label="объём" role="img" aria-label="Наращивание, объём"></div>
+      <div class="ph ph5" style="background:url('img/work8.jpg') center/cover" data-label="ламинарка + объем" role="img" aria-label="Ламинирование и наращивание"></div>
+      <div class="ph ph6" style="background:url('img/work9.jpg') center/cover" data-label="объём" role="img" aria-label="Наращивание, объём"></div>
     </div>
   </div>
 </section>
